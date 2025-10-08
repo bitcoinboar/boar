@@ -1,3 +1,7 @@
+Since everyone is arguing over very basic things that are incredibly easy to change, here's a full node that lets you choose your own mempool policy, pruning policy, op_return size, etc. The only thing that isn't easy to change are things that actually matter to consensus.
+
+This is NOT a fork of Bitcoin Core, it's a WIP forked from https://github.com/libbitcoin/libbitcoin-node 
+
 [![Build Status](https://github.com/libbitcoin/libbitcoin-node/actions/workflows/ci.yml/badge.svg?branch=version3)](https://github.com/libbitcoin/libbitcoin-node/actions/workflows/ci.yml)
 
 [![Coverage Status](https://coveralls.io/repos/libbitcoin/libbitcoin-node/badge.svg?branch=version3)](https://coveralls.io/r/libbitcoin/libbitcoin-node?branch=version3)
